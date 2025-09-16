@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;         
+  margin: 40px 0;     
+}
+
+.header {
+  background-color: purple;
+  padding: 10px 40px;
+}
+
+.nav {
+  display: flex;
+  justify-content: left;
+  gap: 20px;
+}
+
+.nav button {
+  background-color: cyan;
+  border: none;
+  padding: 10px 20px;
+}
+
+.main {
+  display: flex;
+  height: 70vh; 
+}
+
+.left {
+  flex: 2;
+  background-color: yellow;
+}
+
+.right {
+  flex: 1;
+  background-color: green;
+}
